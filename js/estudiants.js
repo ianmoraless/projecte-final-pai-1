@@ -10,6 +10,7 @@ function exercici01() {
   // TODO: Calcula quants registres hi ha a obj i mostra el nombre total a #resultats.
 }
 
+
 function exercici02() {
   // TODO: Determina el dia de la setmana amb més accidents i mostra'n el resultat.
 }
